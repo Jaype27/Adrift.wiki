@@ -1,3 +1,8 @@
+November 8, 2017
+Jp
+- Change the way player collects items
+- Winning condition
+
 November 7, 2017
 Jp
 - Inventory
